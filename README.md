@@ -1,12 +1,49 @@
-﻿# Yatzy Refactoring Kata
+# Yatzy Refactoring Project
 
-This Refactoring Kata was designed by Jon Jagger and is available in his Cyber-Dojo. See [his blog post](http://jonjagger.blogspot.co.uk/2012/05/yahtzee-cyber-dojo-refactoring-in-java.html)
+## Project Description
+This project focuses on refactoring legacy Python code of the Yatzy game. The objective is to improve code quality, readability, maintainability, and object-oriented design while preserving the original functionality.
 
-I have changed it a little, so that the rules more closely match the original game.
+## Technologies Used
+- Python
+- Git and GitHub
+- Pytest
 
-If you like this Kata, you may be interested in [my books](https://leanpub.com/u/emilybache) and website [SammanCoaching.org](https://sammancoaching.org)
+## How to Run the Project
 
-## Kata Description
+1. Install Python on your computer.
+2. Clone or download this repository.
+3. Open the project folder in terminal.
+4. Install pytest:
 
-The problem that this code is designed to solve is explained here: [Yatzy](https://sammancoaching.org/kata_descriptions/yatzy.html)
+```bash
+pip install pytest
+```
 
+5. Run the tests:
+
+```bash
+python -m pytest -v
+```
+
+## Refactoring Objectives
+- Identify code smells.
+- Remove duplicated code.
+- Improve method structure.
+- Apply suitable refactoring techniques.
+- Maintain existing behavior through tests.
+
+## Group Members
+
+| No. | Name | Roll Number |
+|---|---|---|
+| 1 | Muhammad Imran | SWEN241102006 |
+| 2 | Muhammad Shahzaib | SWEN241102004 |
+| 3 | Ali Hassan |SWEN241102024 |
+| 4 | Hamza Abrar | SWEN241102055 |
+| 5 | Ahsan Luqman | SWEN241102061 |
+| 6 | Gullraiz Haider | SWEN241102009 |
+| 7 | Abdullah Azhar | SWEN241102010 |
+| 8 | Rafaqt ALI | SWEN241102011 |
+
+## Project Status
+Refactoring in progress.
